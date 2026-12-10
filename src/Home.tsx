@@ -75,12 +75,16 @@ export function Home() {
         <div>
           <dt>Multidisciplinary professional experience</dt>
           <dd>{profile.multidisciplinaryExperience.replace("About ", "~")}</dd>
-          <small>As of {profile.experienceAsOf}</small>
+          <dd className="highlight-date">
+            <small>As of {profile.experienceAsOf}</small>
+          </dd>
         </div>
         <div>
           <dt>Freelance web development and digital design</dt>
           <dd>{profile.freelanceExperience}</dd>
-          <small>As of {profile.experienceAsOf}</small>
+          <dd className="highlight-date">
+            <small>As of {profile.experienceAsOf}</small>
+          </dd>
         </div>
         {projects.length > 0 && (
           <div>

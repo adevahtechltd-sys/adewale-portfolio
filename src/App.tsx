@@ -193,7 +193,11 @@ export function App() {
       </a>
       <header className="site-header">
         <div className="container header-row">
-          <Link className="brand" to="/" aria-label={profile.name + " home"}>
+          <Link
+            className="brand"
+            to="/"
+            aria-label={profile.initials + " " + profile.name + " home"}
+          >
             <span aria-hidden="true">{profile.initials}</span>
             <strong>{profile.name}</strong>
           </Link>
