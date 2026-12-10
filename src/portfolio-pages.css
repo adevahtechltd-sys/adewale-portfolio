@@ -1,0 +1,171 @@
+@layer components {
+  .portfolio-intro {
+    margin-bottom: 0;
+  }
+  .portfolio-page .portfolio-intro + .portfolio-section {
+    margin-top: clamp(1rem, 3vw, 2rem);
+  }
+  .portfolio-section {
+    padding-block: clamp(1.85rem, 4vw, 3.75rem);
+  }
+  .portfolio-section .catalogue-empty {
+    margin-top: 1rem;
+  }
+  .catalogue-empty h3 {
+    font-size: clamp(1.25rem, 3vw, 1.6rem);
+    margin-bottom: 0.45rem;
+  }
+  .portfolio-toolbar {
+    margin-bottom: 0.75rem;
+  }
+  .portfolio-preview {
+    display: inline-block;
+    padding: 0.45rem 0.65rem;
+    margin-bottom: 0.9rem;
+    color: var(--accent);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 650;
+  }
+  .portfolio-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .portfolio-card .featured-caption {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 0.45rem;
+  }
+  .portfolio-card .text-action {
+    margin-top: auto;
+  }
+  .portfolio-cover {
+    background: var(--canvas);
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+  }
+  .portfolio-cover img {
+    width: 100%;
+    height: 100%;
+    max-height: 17rem;
+    object-fit: contain;
+  }
+  .portfolio-detail-intro:not(:has(figure)) {
+    grid-template-columns: 1fr;
+  }
+  .portfolio-detail-intro .profile-lede {
+    margin-top: 0.75rem;
+  }
+  .portfolio-hero-image {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .portfolio-hero-image img {
+    max-height: 34rem;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .portfolio-hero-image figcaption {
+    color: var(--muted);
+    padding: 0.65rem 1rem;
+  }
+  .portfolio-contact {
+    margin-block: clamp(1.4rem, 4vw, 3rem) 0;
+  }
+  .portfolio-contact .text-action {
+    margin-top: 0.45rem;
+  }
+  .portfolio-missing {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2rem, 6vw, 4.25rem);
+  }
+  .portfolio-policy {
+    padding: 1.15rem;
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 0.75rem;
+    align-items: start;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .portfolio-policy svg {
+    flex: none;
+    color: var(--accent);
+  }
+  .portfolio-policy h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  .portfolio-policy p,
+  .qa-method p,
+  .behaviour-grid p {
+    color: var(--muted);
+  }
+  .qa-method {
+    list-style: decimal outside;
+    padding-inline-start: 1.3rem;
+  }
+  .qa-method li {
+    border-top: 1px solid var(--line);
+    padding: 0.9rem 0.5rem;
+  }
+  .qa-method li::marker {
+    color: var(--accent);
+    font-weight: 650;
+  }
+  .qa-method h3,
+  .behaviour-grid h3 {
+    font-size: 1.13rem;
+    margin-bottom: 0.3rem;
+  }
+  .behaviour-grid {
+    display: grid;
+    gap: 0.9rem;
+  }
+  .behaviour-grid > div {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 1rem;
+  }
+  .portfolio-video {
+    max-width: 48rem;
+    margin-bottom: 1rem;
+  }
+  .portfolio-video video {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  .portfolio-video figcaption {
+    color: var(--muted);
+    margin-top: 0.5rem;
+  }
+  .phase4-home-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.25rem;
+    margin-top: 0.85rem;
+  }
+  @media (min-width: 45rem) {
+    .portfolio-toolbar {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+    }
+    .behaviour-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}

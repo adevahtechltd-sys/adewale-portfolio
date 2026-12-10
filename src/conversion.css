@@ -1,0 +1,366 @@
+@layer components {
+  .conversion-section {
+    padding-block: clamp(1.7rem, 4vw, 3.75rem);
+  }
+  .conversion-page .project-intro {
+    margin-bottom: clamp(1rem, 2vw, 2rem);
+  }
+  .service-ledger,
+  .workflow-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  .service-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: clamp(1rem, 2.2vw, 1.65rem);
+  }
+  .service-card h3,
+  .workflow-grid h3 {
+    font-size: clamp(1.1rem, 2vw, 1.38rem);
+  }
+  .service-card p,
+  .workflow-grid p,
+  .service-faq p {
+    color: var(--muted);
+  }
+  .service-card ul {
+    list-style: disc;
+    padding-inline-start: 1.1rem;
+  }
+  .service-card li + li {
+    margin-top: 0.25rem;
+  }
+  .service-card .text-action {
+    margin-top: auto;
+    align-self: start;
+  }
+  .workflow-grid {
+    counter-reset: step;
+  }
+  .workflow-grid li {
+    counter-increment: step;
+    padding: 1rem;
+    border-top: 1px solid var(--line);
+  }
+  .workflow-grid li::before {
+    content: counter(step, decimal-leading-zero);
+    color: var(--accent);
+    font: 700 1.6rem/1 var(--heading);
+    display: block;
+    margin-bottom: 0.55rem;
+  }
+  .workflow-grid h3 {
+    margin-bottom: 0.4rem;
+  }
+  .engagement-grid {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .service-faq details {
+    border-top: 1px solid var(--line);
+    padding-block: 0.7rem;
+  }
+  .service-faq summary {
+    cursor: pointer;
+    font-weight: 650;
+  }
+  .service-faq p {
+    margin-top: 0.5rem;
+  }
+  .conversion-cta {
+    margin-block: clamp(1.3rem, 4vw, 3rem) 0;
+  }
+  .resume-name {
+    font: 700 clamp(1.7rem, 4vw, 3.1rem)/1.1 var(--heading);
+    margin-block: 0.6rem;
+  }
+  .resume-actions {
+    margin-top: 1rem;
+  }
+  .resume-projects {
+    display: grid;
+    gap: 0.55rem;
+  }
+  .resume-projects li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 1rem;
+    border-top: 1px solid var(--line);
+    padding-block: 0.55rem;
+  }
+  .resume-projects a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .resume-projects span {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  .contact-layout {
+    display: grid;
+    gap: clamp(1rem, 4vw, 3rem);
+    align-items: start;
+  }
+  .contact-options,
+  .contact-composer {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: clamp(0.9rem, 3vw, 2rem);
+    min-width: 0;
+  }
+  .contact-options h2,
+  .contact-composer h2 {
+    font-size: clamp(1.45rem, 3vw, 2rem);
+    margin-block: 0.35rem 0.8rem;
+  }
+  .contact-location {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--muted);
+    margin-block: 0.8rem;
+  }
+  .contact-option-links {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .contact-option-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    font-weight: 650;
+  }
+  .contact-fields {
+    display: grid;
+    gap: 1rem;
+    margin-block: 1rem;
+  }
+  .contact-field {
+    display: block;
+    font-weight: 650;
+    min-width: 0;
+  }
+  .contact-field input,
+  .contact-field select,
+  .contact-field textarea,
+  .enquiry-preview textarea {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    resize: vertical;
+    padding: 0.6rem 0.65rem;
+    margin-top: 0.3rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--canvas);
+    color: var(--text);
+    font: inherit;
+    font-weight: 400;
+  }
+  .field-wide {
+    grid-column: 1 / -1;
+  }
+  .field-optional {
+    color: var(--muted);
+    font-size: 0.83rem;
+    font-weight: 450;
+  }
+  .contact-error,
+  .form-error-summary {
+    color: #a4281e;
+    font-size: 0.9rem;
+  }
+  :root[data-theme="dark"] .contact-error,
+  :root[data-theme="dark"] .form-error-summary {
+    color: #ffb7ad;
+  }
+  .contact-error {
+    display: block;
+    margin-top: 0.3rem;
+  }
+  .form-error-summary {
+    margin-top: 0.75rem;
+    font-weight: 650;
+  }
+  .contact-field [aria-invalid="true"] {
+    border-color: currentColor;
+  }
+  .enquiry-preview {
+    margin-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+  }
+  .enquiry-preview h3 {
+    font-size: 1.2rem;
+  }
+  .enquiry-preview .profile-actions {
+    margin-block: 0.75rem;
+  }
+  .contact-copy-status {
+    font-size: 0.9rem;
+    color: var(--accent);
+  }
+  .footer-links {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem clamp(0.5rem, 2vw, 1rem);
+    flex-wrap: wrap;
+    justify-content: end;
+  }
+  @media (min-width: 42rem) {
+    .service-ledger,
+    .workflow-grid,
+    .engagement-grid,
+    .contact-fields {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 59rem) {
+    .service-ledger,
+    .workflow-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .contact-layout {
+      grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.65fr);
+    }
+  }
+}
+
+@media print {
+  @page {
+    margin: 13mm;
+  }
+  html:has(.resume-page) {
+    color-scheme: light;
+  }
+  body:has(.resume-page) {
+    background: #fff;
+  }
+  body:has(.resume-page)
+    :is(.site-header, .site-footer, .skip-link, .resume-actions) {
+    display: none !important;
+  }
+  .resume-page {
+    --canvas: #fff;
+    --surface: #fff;
+    --text: #111;
+    --muted: #333;
+    --accent: #111;
+    --line: #aaa;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    color: #111;
+    font-size: 9.5pt;
+  }
+  .resume-page .resume-header {
+    margin: 0;
+  }
+  .resume-page .resume-header h1 {
+    font-size: 22pt;
+    margin-bottom: 0.25rem;
+  }
+  .resume-page .resume-name {
+    font-size: 16pt;
+    margin-block: 0.25rem;
+  }
+  .resume-page .profile-lede {
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+  .resume-page .conversion-section {
+    padding-block: 0.55rem;
+  }
+  .resume-page h2 {
+    font-size: 13pt;
+    margin-bottom: 0.35rem;
+    break-after: avoid;
+  }
+  .resume-page h3 {
+    font-size: 10pt;
+    break-after: avoid;
+  }
+  .resume-page li {
+    break-inside: avoid;
+  }
+  .resume-page
+    :is(
+      .career-timeline li,
+      .service-preview li,
+      .earlier-roles li,
+      .resume-projects li,
+      .tool-groups section
+    ) {
+    padding-block: 0.25rem;
+  }
+  .resume-page .career-timeline {
+    margin-bottom: 0.3rem;
+  }
+  .resume-page .earlier-heading {
+    margin-block: 0.45rem;
+  }
+  .resume-page :is(.engagement-grid, .resume-projects) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 1rem;
+  }
+  .resume-page :is(.career-timeline li, .tool-groups section) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  }
+}
+.resume-home-link {
+  margin-inline-start: 0.65rem;
+}
+
+@layer components {
+  .vision-values h3 {
+    margin-block: 1.5rem 0.75rem;
+    font-size: 1.35rem;
+  }
+  .vision-values ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 0.65rem;
+  }
+  .vision-values li {
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+  }
+  .direct-contact {
+    display: grid;
+    gap: 0.55rem;
+    margin-block: 0.75rem;
+  }
+  .direct-contact a {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .direct-contact:not(.compact) a {
+    display: block;
+    padding: 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    font-weight: 650;
+  }
+  .direct-contact a span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+  .direct-contact.compact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .site-footer .direct-contact {
+    margin: 0;
+  }
+}

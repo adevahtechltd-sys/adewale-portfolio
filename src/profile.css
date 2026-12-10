@@ -1,0 +1,452 @@
+@layer components {
+  .profile-page {
+    --section-gap: clamp(2.5rem, 6vw, 6rem);
+  }
+  .home-hero {
+    display: grid;
+    gap: clamp(1.8rem, 5vw, 5rem);
+    align-items: center;
+    padding-block: clamp(3rem, 7vw, 7rem);
+  }
+  .hero-divider {
+    margin-inline: 2px;
+    width: 1px;
+    height: 1rem;
+    border-radius: 0;
+    background: var(--line);
+  }
+  .home-hero .eyebrow {
+    flex-wrap: wrap;
+  }
+  .hero-greeting {
+    font-family: var(--heading);
+    font-size: clamp(1.1rem, 2vw, 1.45rem);
+    font-weight: 600;
+    margin-block: 1.35rem 0.55rem;
+  }
+  .home-hero h1,
+  .about-header h1 {
+    font-size: clamp(2.5rem, 5.5vw, 6.3rem);
+    letter-spacing: -0.065em;
+    line-height: 0.99;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .hero-copy,
+  .profile-lede {
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    line-height: 1.65;
+    color: var(--muted);
+    max-width: 42rem;
+  }
+  .hero-copy {
+    margin-block: 1.15rem 1.5rem;
+  }
+  .profile-actions,
+  .profile-socials,
+  .profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .profile-socials {
+    margin-top: 1rem;
+  }
+  .text-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    font-weight: 650;
+    color: var(--accent);
+  }
+  .text-action:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+  .profile-portrait {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .profile-portrait img,
+  .portrait-monogram {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+  }
+  .portrait-monogram {
+    display: grid;
+    place-items: center;
+    background: var(--surface);
+    color: var(--accent);
+  }
+  .portrait-monogram span {
+    font: 700 clamp(5rem, 16vw, 13rem)/1 var(--heading);
+    letter-spacing: -0.115em;
+    border-block: 1px solid var(--line);
+    padding: 0.12em 0.13em 0.16em 0;
+  }
+  .profile-portrait figcaption {
+    border-top: 1px solid var(--line);
+    padding: 0.85rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.4rem;
+    font-weight: 650;
+  }
+  .profile-portrait figcaption span {
+    color: var(--muted);
+    font-weight: 400;
+  }
+  .profile-highlights {
+    display: grid;
+    border-block: 1px solid var(--line);
+  }
+  .profile-highlights > div {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: start;
+    gap: 0.45rem;
+    padding: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .profile-highlights > div:last-child {
+    border-bottom: 0;
+  }
+  .profile-highlights dt {
+    color: var(--muted);
+  }
+  .profile-highlights dd {
+    color: var(--accent);
+    font: 700 clamp(2rem, 5vw, 3.5rem)/1 var(--heading);
+  }
+  .profile-section {
+    padding-block: var(--section-gap);
+    border-bottom: 1px solid var(--line);
+  }
+  .profile-section h2,
+  .profile-contact h2 {
+    font-size: clamp(1.7rem, 4vw, 3.2rem);
+    letter-spacing: -0.05em;
+    margin-bottom: 1.25rem;
+    text-wrap: balance;
+  }
+  .profile-split {
+    display: grid;
+    gap: 1.25rem 3.5rem;
+  }
+  .profile-split .eyebrow {
+    margin-bottom: 0.65rem;
+  }
+  .expertise-grid,
+  .featured-grid {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  }
+  .expertise-grid article {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    padding: 1.3rem;
+    border-radius: 10px;
+  }
+  .expertise-grid svg {
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+  .expertise-grid h3,
+  .featured-caption h3,
+  .career-timeline h3 {
+    font-size: 1.17rem;
+    margin-bottom: 0.4rem;
+  }
+  .expertise-grid p,
+  .career-timeline p,
+  .education-preview p,
+  .profile-contact > p,
+  .earlier-roles span {
+    color: var(--muted);
+  }
+  .featured-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    border-radius: 10px;
+    min-width: 0;
+  }
+  .project-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 2.6 / 1;
+    background: var(--canvas);
+    border-bottom: 1px solid var(--line);
+  }
+  .project-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .project-art span {
+    color: var(--accent);
+    font: 700 clamp(1.75rem, 4vw, 3.5rem)/1 var(--heading);
+    letter-spacing: -0.1em;
+  }
+  .project-art small {
+    position: absolute;
+    bottom: 0.4rem;
+    left: 0.6rem;
+    color: var(--muted);
+    font-size: 0.67rem;
+  }
+  .featured-caption {
+    padding: 1rem;
+  }
+  .featured-caption h3 {
+    overflow-wrap: anywhere;
+  }
+  .career-timeline {
+    border-top: 1px solid var(--line);
+    margin-bottom: 0.85rem;
+  }
+  .career-timeline > li {
+    display: grid;
+    gap: 0.45rem 1rem;
+    padding: 1.15rem 0.85rem;
+    border-bottom: 1px solid var(--line);
+    border-left: 2px solid var(--line);
+  }
+  .career-timeline .career-date {
+    font-size: 0.85rem;
+    font-weight: 650;
+    color: var(--accent);
+  }
+  .career-timeline .career-org {
+    color: var(--text);
+    margin-bottom: 0.3rem;
+  }
+  .tool-groups {
+    display: grid;
+  }
+  .tool-groups > section {
+    display: grid;
+    gap: 0.5rem 1rem;
+    align-items: start;
+    border-top: 1px solid var(--line);
+    padding: 0.75rem 0;
+  }
+  .tool-groups h3 {
+    margin-top: 0.25rem;
+  }
+  .service-preview li,
+  .earlier-roles > li {
+    border-top: 1px solid var(--line);
+    padding-block: 0.65rem;
+  }
+  .education-preview {
+    align-self: start;
+    background: var(--surface);
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .education-preview h3 {
+    margin-bottom: 0.45rem;
+  }
+  .profile-contact {
+    margin-block: var(--section-gap);
+    padding: clamp(1rem, 5vw, 3rem);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: 12px;
+  }
+  .profile-contact .eyebrow {
+    margin-bottom: 0.6rem;
+  }
+  .contact-note,
+  .draft-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .about-header {
+    padding-block: clamp(2.5rem, 7vw, 7rem);
+    border-bottom: 1px solid var(--line);
+  }
+  .about-header h1 {
+    margin-block: 0.75rem;
+  }
+  .profile-prose {
+    max-width: 46rem;
+    font-size: clamp(1rem, 1.6vw, 1.12rem);
+    line-height: 1.75;
+    color: var(--muted);
+  }
+  .profile-prose p + p {
+    margin-top: 1rem;
+  }
+  .earlier-heading {
+    font-size: 1.35rem;
+    margin-block: 1.7rem 0.7rem;
+  }
+  .earlier-roles > li {
+    display: grid;
+    gap: 0.25rem 0.75rem;
+  }
+  #featured-heading,
+  #availability-title {
+    scroll-margin-block-start: 1.25rem;
+  }
+  @media (min-width: 42rem) {
+    .profile-highlights {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .profile-highlights > div {
+      border-inline-end: 1px solid var(--line);
+    }
+    .profile-highlights > div:nth-last-child(-n + 2) {
+      border-bottom: 0;
+    }
+    .profile-highlights > div:nth-child(2n) {
+      border-inline-end: 0;
+    }
+    .career-timeline > li,
+    .tool-groups > section {
+      grid-template-columns: minmax(10rem, 1fr) 3fr;
+    }
+    .earlier-roles > li {
+      grid-template-columns: 1fr 2fr;
+    }
+    .featured-grid,
+    .expertise-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 56rem) {
+    .profile-highlights {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .profile-highlights > div {
+      border-bottom: 0;
+    }
+    .profile-highlights > div:nth-child(2) {
+      border-inline-end: 1px solid var(--line);
+    }
+    .home-hero {
+      grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+    }
+    .profile-split {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    }
+    .expertise-grid,
+    .featured-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}
+
+@layer components {
+  .profile-portrait {
+    width: min(100%, 22rem);
+    justify-self: center;
+  }
+  .portrait-frame {
+    aspect-ratio: 960 / 1300;
+  }
+  .portrait-frame > img,
+  .portrait-frame > .portrait-monogram {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+  .about-header {
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  @media (min-width: 56rem) {
+    .about-header {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+    }
+  }
+}
+
+@layer components {
+  .home-hero {
+    gap: clamp(1.75rem, 4vw, 4.25rem);
+    padding-block: clamp(2rem, 5vw, 4.75rem);
+    background: radial-gradient(
+      ellipse at 80% 34%,
+      color-mix(in srgb, var(--accent) 9%, transparent),
+      transparent 64%
+    );
+  }
+  .home-hero h1 {
+    font-size: clamp(2.5rem, 5.15vw, 5.8rem);
+    line-height: 1.05;
+    letter-spacing: -0.056em;
+    text-wrap: initial;
+  }
+  .home-hero h1 span {
+    color: var(--accent);
+    display: inline-block;
+    max-width: 100%;
+  }
+  .home-hero .profile-portrait {
+    width: min(100%, 25rem);
+  }
+  .profile-highlights > div {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    align-content: start;
+    align-items: start;
+  }
+  .profile-highlights dd {
+    grid-row: 1;
+    font-size: clamp(1.85rem, 4vw, 3.1rem);
+    white-space: nowrap;
+  }
+  .profile-highlights dt {
+    grid-row: 2;
+    line-height: 1.35;
+    max-width: 26ch;
+  }
+  .profile-highlights small {
+    grid-row: 3;
+    color: var(--muted);
+  }
+  .about-header {
+    gap: clamp(1rem, 4vw, 3rem);
+    padding-block: clamp(1.6rem, 3vw, 3rem);
+  }
+  .about-header .profile-portrait {
+    width: min(100%, 16rem);
+  }
+  .about-biography {
+    gap: 0.5rem 2rem;
+    padding-block: clamp(2rem, 4vw, 3.5rem);
+  }
+  .about-biography .profile-prose {
+    max-width: 66ch;
+  }
+  @media (min-width: 56rem) {
+    .home-hero {
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 25rem);
+    }
+    .about-header {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 16rem);
+    }
+    .about-biography {
+      grid-template-columns: minmax(12rem, 0.65fr) minmax(0, 2fr);
+    }
+    .home-hero .profile-portrait,
+    .about-header .profile-portrait {
+      justify-self: end;
+    }
+  }
+}
